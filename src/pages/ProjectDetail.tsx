@@ -40,8 +40,6 @@ const techLogoMap: Record<string, string> = {
   Vite: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg",
   MySQL:
     "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg",
-  PostgreSQL:
-    "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg",
   Git: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg",
   GitHub:
     "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg",
