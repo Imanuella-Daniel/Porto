@@ -21,14 +21,6 @@ export default function Layout() {
 
       <header className="fixed top-5 inset-x-0 z-50 flex justify-center px-4 pointer-events-none">
         <div className="pointer-events-auto flex items-center gap-1 sm:gap-2 px-2 py-1.5 sm:px-2.5 sm:py-1.5 rounded-full border border-white/10 bg-[#060810]/80 backdrop-blur-xl shadow-[0_12px_36px_rgba(0,0,0,0.6)] transition-all">
-          <Link
-            to="/"
-            className="w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-blue-400/30 bg-blue-500/10 flex items-center justify-center text-[12px] sm:text-[13px] font-serif italic text-blue-200 no-underline transition-all hover:scale-105 hover:border-blue-400/60 shadow-[0_0_12px_rgba(59,130,246,0.15)] flex-shrink-0"
-            title="Imanuella Daniel"
-          >
-            ID
-          </Link>
-
           <nav className="hidden md:flex items-center gap-0.5">
             {[
               { label: "Beranda", to: "/" },
