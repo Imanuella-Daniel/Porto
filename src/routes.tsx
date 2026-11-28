@@ -1,7 +1,6 @@
 import { createBrowserRouter, Navigate } from 'react-router';
 import Layout from './components/Layout';
 import Home from './pages/Home';
-import About from './pages/About';
 import Projects from './pages/Projects';
 import ProjectDetail from './pages/ProjectDetail';
 import Experience from './pages/Experience';
@@ -13,7 +12,7 @@ export const router = createBrowserRouter([
     Component: Layout,
     children: [
       { index: true, Component: Home },
-      { path: 'about', Component: About },
+      { path: 'about', element: <Navigate to="/#profile" replace /> },
       { path: 'projects', Component: Projects },
       { path: 'projects/:id', Component: ProjectDetail },
       { path: 'experience', Component: Experience },

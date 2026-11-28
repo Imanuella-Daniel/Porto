@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import type { Certification } from "../data/experience";
 
 interface CertificateModalProps {
@@ -35,19 +36,18 @@ export default function CertificateModal({ cert, onClose }: CertificateModalProp
     setTimeout(() => setCopied(false), 2000);
   };
 
-  return (
+  return createPortal(
     <div
       role="dialog"
       aria-modal="true"
       aria-labelledby="cert-modal-title"
-      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 md:p-8 bg-black/85 backdrop-blur-md animate-in fade-in duration-200"
+      className="fixed inset-0 z-[60] flex items-center justify-center p-3 sm:p-5 md:p-8 bg-black/85 backdrop-blur-md animate-in fade-in duration-200"
       onClick={onClose}
     >
       <div
         onClick={(e) => e.stopPropagation()}
         className="relative flex flex-col w-full max-w-5xl max-h-[92vh] rounded-2xl sm:rounded-3xl border border-white/15 bg-[#070a14] shadow-[0_25px_80px_rgba(0,0,0,0.85)] overflow-hidden"
       >
-        {/* Header Bar */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-white/10 px-5 sm:px-7 py-4 bg-white/[0.02]">
           <div className="min-w-0 pr-2">
             <div className="flex flex-wrap items-center gap-2 mb-1.5">
@@ -58,11 +58,6 @@ export default function CertificateModal({ cert, onClose }: CertificateModalProp
               <span className="font-mono text-[11px] text-slate-400">
                 {cert.date}
               </span>
-              {cert.hours && (
-                <span className="rounded-full border border-emerald-400/20 bg-emerald-500/10 px-2 py-0.5 font-mono text-[10px] text-emerald-300">
-                  ⏱ {cert.hours}
-                </span>
-              )}
               {cert.score && (
                 <span className="rounded-full border border-amber-400/20 bg-amber-500/10 px-2 py-0.5 font-mono text-[10px] text-amber-300">
                   🎯 {cert.score}
@@ -79,7 +74,6 @@ export default function CertificateModal({ cert, onClose }: CertificateModalProp
             </h3>
           </div>
 
-          {/* Action Buttons */}
           <div className="flex items-center gap-2 shrink-0">
             {cert.credentialUrl && (
               <a
@@ -142,9 +136,7 @@ export default function CertificateModal({ cert, onClose }: CertificateModalProp
             </button>
           </div>
         </div>
-
-        {/* Viewer Body */}
-        <div className="relative flex-1 overflow-auto bg-[#03050a] p-3 sm:p-5 flex items-center justify-center min-h-[50vh] sm:min-h-[62vh]">
+   <div className="relative flex-1 overflow-auto bg-[#03050a] p-3 sm:p-5 flex items-center justify-center min-h-[50vh] sm:min-h-[62vh]">
           {cert.fileType === "image" ? (
             <div className="relative flex items-center justify-center w-full h-full max-h-[72vh]">
               <img
@@ -184,8 +176,7 @@ export default function CertificateModal({ cert, onClose }: CertificateModalProp
           )}
         </div>
 
-        {/* Footer Info Area */}
-        <div className="border-t border-white/10 px-5 sm:px-7 py-3.5 bg-white/[0.015] flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
+       <div className="border-t border-white/10 px-5 sm:px-7 py-3.5 bg-white/[0.015] flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
           <div className="space-y-1">
             <p className="text-slate-300 leading-relaxed max-w-2xl text-[12px] sm:text-[13px]">
               {cert.description}
@@ -229,6 +220,6 @@ export default function CertificateModal({ cert, onClose }: CertificateModalProp
         </div>
       </div>
     </div>
-  );
+  , document.body);
 }
 

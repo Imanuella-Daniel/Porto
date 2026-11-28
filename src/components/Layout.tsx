@@ -3,15 +3,7 @@ import { Link, useLocation, Outlet, ScrollRestoration } from "react-router";
 import { motion, AnimatePresence } from "framer-motion";
 import Footer from "./Footer";
 
-import cvPdf from "../assets/CV_Imanuella Daniel.pdf";
-
-const nav = [
-  { label: "Beranda", to: "/" },
-  { label: "Tentang Saya", to: "/about" },
-  { label: "Proyek", to: "/projects" },
-  { label: "Pengalaman", to: "/experience" },
-  { label: "Kontak", to: "/contact" },
-];
+import cvPdf from "../assets/CV_Imanuella_Daniel.pdf";
 
 function isActive(to: string, pathname: string) {
   return to === "/" ? pathname === "/" : pathname.startsWith(to);
@@ -42,7 +34,6 @@ export default function Layout() {
               { label: "Beranda", to: "/" },
               { label: "Proyek", to: "/projects" },
               { label: "Pengalaman", to: "/experience" },
-              { label: "Tentang", to: "/about" },
             ].map((item) => (
               <Link
                 key={item.to}
@@ -131,7 +122,6 @@ export default function Layout() {
             { label: "Beranda", to: "/" },
             { label: "Proyek", to: "/projects" },
             { label: "Pengalaman", to: "/experience" },
-            { label: "Tentang", to: "/about" },
             { label: "Kontak ↗", to: "/contact" },
           ].map((item) => (
             <Link

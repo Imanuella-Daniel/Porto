@@ -65,7 +65,6 @@ export default function Experience() {
         ? []
         : allTimelineItems.filter((item) => item.type === activeTab);
 
-  // Sertifikasi Profesional HANYA tampil jika klik tab sertifikasi
   const showCertifications = activeTab === "certifications";
 
   const filteredCertifications = useMemo(() => {
@@ -78,7 +77,6 @@ export default function Experience() {
       <AtmosphericBg />
 
       <div className="mx-auto max-w-7xl px-5 pb-24 pt-12 sm:px-8 sm:pt-20 lg:px-12 lg:pt-24">
-        {/* Page Header (hanya muncul jika BUKAN tab Sertifikasi) */}
         {activeTab !== "certifications" && (
           <Reveal delay={0.1}>
             <section className="mb-8 sm:mb-10">
@@ -93,14 +91,12 @@ export default function Experience() {
           </Reveal>
         )}
 
-        {/* Main Tabs (tanpa angka/jumlah) */}
         <Reveal delay={0.16}>
           <div
-            className={`flex flex-wrap items-center gap-2 ${
-              activeTab !== "certifications"
-                ? "mb-14 border-t border-white/10 pt-8"
-                : "mb-10 pt-1 sm:pt-2"
-            }`}
+            className={`flex flex-wrap items-center gap-2 ${activeTab !== "certifications"
+              ? "mb-14 border-t border-white/10 pt-8"
+              : "mb-10 pt-1 sm:pt-2"
+              }`}
           >
             {tabs.map((tab) => {
               const active = activeTab === tab.id;
@@ -110,11 +106,10 @@ export default function Experience() {
                   key={tab.id}
                   type="button"
                   onClick={() => handleTabChange(tab.id)}
-                  className={`group relative overflow-hidden rounded-full border px-4 py-2.5 text-xs transition-all duration-300 cursor-pointer ${
-                    active
-                      ? "border-blue-400/70 bg-blue-500/15 text-blue-200 shadow-[0_0_24px_rgba(59,130,246,0.12)]"
-                      : "border-white/10 bg-white/[0.02] text-slate-400 hover:border-blue-400/40 hover:text-slate-200"
-                  }`}
+                  className={`group relative overflow-hidden rounded-full border px-4 py-2.5 text-xs transition-all duration-300 cursor-pointer ${active
+                    ? "border-blue-400/70 bg-blue-500/15 text-blue-200 shadow-[0_0_24px_rgba(59,130,246,0.12)]"
+                    : "border-white/10 bg-white/[0.02] text-slate-400 hover:border-blue-400/40 hover:text-slate-200"
+                    }`}
                 >
                   {active && <span className="mr-2 text-blue-400">✳</span>}
                   <span>{tab.label}</span>
@@ -124,7 +119,6 @@ export default function Experience() {
           </div>
         </Reveal>
 
-        {/* Work & Organization Timeline */}
         {displayedTimeline.length > 0 && (
           <div className="relative mb-20">
             <div
@@ -179,9 +173,10 @@ export default function Experience() {
                               key={dIdx}
                               className="flex items-start gap-3 text-xs leading-relaxed text-slate-300 sm:text-sm"
                             >
-                              <span className="text-blue-400 mt-1 shrink-0">
-                                ✳
-                              </span>
+                              <span
+                                aria-hidden="true"
+                                className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-400"
+                              />
                               <span>{detail}</span>
                             </li>
                           ))}
@@ -208,7 +203,6 @@ export default function Experience() {
           </div>
         )}
 
-        {/* Certifications Section (Hanya tampil jika activeTab === "certifications") */}
         {showCertifications && (
           <Reveal delay={0.2}>
             <section>
@@ -220,15 +214,12 @@ export default function Experience() {
                   </span>
                 </div>
                 <h1 className="m-0 text-3xl font-medium tracking-tight text-white sm:text-4xl md:text-5xl">
-                  Sertifikasi Profesional
+                  Sertifikasi
                   <span className="text-blue-500">.</span>
                 </h1>
-                <p className="mt-2.5 text-sm text-slate-400 max-w-2xl sm:text-base">
-                  Kumpulan 12 sertifikat kompetensi terverifikasi dari Dicoding Indonesia, AWS, Google Developers, British Council, dan Universitas Atma Jaya Yogyakarta.
-                </p>
+
               </div>
 
-              {/* Sub-filters Category Pills (tanpa angka/jumlah) */}
               <div className="mb-10 flex flex-wrap items-center gap-1.5 overflow-x-auto pb-1">
                 {categoryFilters.map((cat) => {
                   const active = certCategory === cat.id;
@@ -238,11 +229,10 @@ export default function Experience() {
                       key={cat.id}
                       type="button"
                       onClick={() => setCertCategory(cat.id)}
-                      className={`rounded-full px-3.5 py-1.5 text-xs font-mono transition-all duration-200 cursor-pointer ${
-                        active
-                          ? "bg-blue-500/20 text-blue-200 border border-blue-400/60 shadow-[0_0_12px_rgba(59,130,246,0.15)]"
-                          : "bg-white/[0.03] text-slate-400 border border-white/10 hover:text-slate-200 hover:border-white/20"
-                      }`}
+                      className={`rounded-full px-3.5 py-1.5 text-xs font-mono transition-all duration-200 cursor-pointer ${active
+                        ? "bg-blue-500/20 text-blue-200 border border-blue-400/60 shadow-[0_0_12px_rgba(59,130,246,0.15)]"
+                        : "bg-white/[0.03] text-slate-400 border border-white/10 hover:text-slate-200 hover:border-white/20"
+                        }`}
                     >
                       {cat.label}
                     </button>
@@ -250,7 +240,6 @@ export default function Experience() {
                 })}
               </div>
 
-              {/* Certificates Cards Grid */}
               <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
                 {filteredCertifications.map((cert) => (
                   <div
@@ -258,7 +247,6 @@ export default function Experience() {
                     className="group relative flex flex-col justify-between rounded-2xl border border-white/10 bg-white/[0.025] p-6 sm:p-7 backdrop-blur-sm transition-all duration-300 hover:border-blue-400/40 hover:bg-white/[0.038] hover:shadow-[0_0_36px_rgba(59,130,246,0.12)]"
                   >
                     <div>
-                      {/* Header Badges */}
                       <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
                         <div className="flex flex-wrap items-center gap-1.5">
                           <span className="rounded-full border border-blue-400/30 bg-blue-500/10 px-2.5 py-0.5 font-mono text-[10px] font-medium text-blue-300">
@@ -272,11 +260,6 @@ export default function Experience() {
                         </div>
 
                         <div className="flex items-center gap-2">
-                          {cert.hours && (
-                            <span className="font-mono text-[11px] text-emerald-400">
-                              ⏱ {cert.hours}
-                            </span>
-                          )}
                           {cert.score && (
                             <span className="font-mono text-[11px] text-amber-400">
                               🎯 {cert.score}
@@ -288,17 +271,14 @@ export default function Experience() {
                         </div>
                       </div>
 
-                      {/* Title */}
                       <h3 className="text-lg font-medium tracking-tight text-white group-hover:text-blue-200 transition-colors">
                         {cert.title}
                       </h3>
 
-                      {/* Description */}
                       <p className="mt-3 text-xs leading-relaxed text-slate-400">
                         {cert.description}
                       </p>
 
-                      {/* Skills Badges */}
                       {cert.skillsList && cert.skillsList.length > 0 && (
                         <div className="mt-4 flex flex-wrap gap-1.5">
                           {cert.skillsList.map((skill) => (
@@ -313,7 +293,6 @@ export default function Experience() {
                       )}
                     </div>
 
-                    {/* Card Footer Actions */}
                     <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-white/[0.08] pt-4">
                       <div className="flex items-center gap-2">
                         <button
@@ -369,8 +348,6 @@ export default function Experience() {
           </Reveal>
         )}
       </div>
-
-      {/* Interactive Modal */}
       <CertificateModal
         cert={selectedCert}
         onClose={() => setSelectedCert(null)}

@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 
 @theme {
@@ -12,19 +12,25 @@
   --color-accent-dim: #1e3a8a;
   --color-accent-soft: rgba(59, 130, 246, 0.1);
 
-  --font-serif: "Instrument Serif", Georgia, serif;
-  --font-sans: "Inter", sans-serif;
-  --font-display: "Inter", sans-serif;
-  --font-body: "Inter", sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
   --font-mono: "JetBrains Mono", monospace;
 }
 
 .font-serif {
-  font-family: "Instrument Serif", Georgia, serif;
+  font-family: "Playfair Display", Georgia, serif;
 }
 
 .font-sans {
-  font-family: "Inter", sans-serif;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Plus Jakarta Sans", sans-serif;
 }
 
 *,
@@ -40,7 +46,7 @@ html {
 body {
   background-color: #05070D;
   color: #f1f5f9;
-  font-family: "Inter", sans-serif;
+  font-family: "Plus Jakarta Sans", sans-serif;
   font-weight: 400;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -77,6 +83,7 @@ body {
 /* Scroll behavior for anchor links */
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 7rem;
 }
 
 @keyframes scroll-indicator {
@@ -129,15 +136,28 @@ html {
   animation: marquee 30s linear infinite;
   display: flex;
   min-width: 200%;
+  gap: 12px;
+  padding-inline: 12px;
 }
 
 .animate-marquee-reverse {
   animation: marquee 30s linear infinite reverse;
   display: flex;
   min-width: 200%;
+  gap: 12px;
+  padding-inline: 12px;
 }
 
-.animate-marquee:hover,
-.animate-marquee-reverse:hover {
+.skills-marquee-group:hover .animate-marquee,
+.skills-marquee-group:hover .animate-marquee-reverse,
+.skills-marquee-group:focus-within .animate-marquee,
+.skills-marquee-group:focus-within .animate-marquee-reverse {
   animation-play-state: paused;
+}
+
+.skills-marquee-mask { mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent); -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .animate-scroll-indicator, .animate-marquee, .animate-marquee-reverse { animation: none; }
 }

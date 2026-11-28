@@ -1,6 +1,9 @@
 import { useNavigate } from "react-router";
+import { useState } from "react";
 import type { Project } from "../data/projects";
 import ProjectImage from "./ProjectImage";
+import CursorBadge from "./CursorBadge";
+import { useInteractivePointer } from "../hooks/useInteractivePointer";
 
 interface ProjectCardProps {
   project: Project;
@@ -9,6 +12,8 @@ interface ProjectCardProps {
 export default function ProjectCard({ project }: ProjectCardProps) {
   const navigate = useNavigate();
   const screenshot = project.screenshots?.[0];
+  const interactivePointer = useInteractivePointer();
+  const [cursor, setCursor] = useState({ x: 0, y: 0, visible: false });
 
   return (
     <article
@@ -23,9 +28,30 @@ export default function ProjectCard({ project }: ProjectCardProps) {
       tabIndex={0}
       aria-label={`Lihat proyek ${project.title}`}
       className="group relative flex h-full min-w-0 cursor-pointer flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/[0.025] backdrop-blur-sm transition-all duration-500 hover:border-blue-400/40 hover:bg-white/[0.035] hover:shadow-[0_0_40px_rgba(59,130,246,0.12)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
+      onMouseMove={(event) => {
+        if (!interactivePointer) return;
+        const bounds = event.currentTarget.getBoundingClientRect();
+        setCursor({
+          x: event.clientX - bounds.left,
+          y: event.clientY - bounds.top,
+          visible: true,
+        });
+      }}
+      onMouseLeave={() => setCursor((current) => ({ ...current, visible: false }))}
     >
-      {/* Thumbnail: consistent aspect ratio */}
-      <div className="relative aspect-[16/10] w-full shrink-0 overflow-hidden border-b border-white/10 bg-[#060810]">
+      {interactivePointer && (
+        <>
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 z-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+            style={{
+              background: `radial-gradient(260px circle at ${cursor.x}px ${cursor.y}px, rgba(59,130,246,0.16), transparent 65%)`,
+            }}
+          />
+          <CursorBadge {...cursor} />
+        </>
+      )}
+  <div className="relative z-10 aspect-[16/10] w-full shrink-0 overflow-hidden border-b border-white/10 bg-[#060810]">
         {screenshot ? (
           <div className="absolute inset-0 transition-transform duration-700 ease-out group-hover:scale-[1.04]">
             <ProjectImage
@@ -44,8 +70,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         <div className="absolute inset-0 bg-gradient-to-t from-[#05070D]/90 via-black/15 to-transparent opacity-80 transition-opacity duration-300 group-hover:opacity-95" />
       </div>
 
-      {/* Content */}
-      <div className="flex flex-1 flex-col p-4 sm:p-5">
+      <div className="relative z-10 flex flex-1 flex-col p-4 sm:p-5">
         <div className="mb-2 flex items-center justify-between gap-3">
           <span className="min-w-0 truncate text-[11px] font-medium uppercase tracking-[0.18em] text-blue-400">
             {project.category.split(" · ")[0]}
@@ -60,8 +85,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           {project.tagline}
         </p>
 
-        {/* Tech tags */}
-        <div className="mt-auto pt-3 flex flex-wrap content-start gap-2">
+       <div className="mt-auto pt-3 flex flex-wrap content-start gap-2">
           {project.tech.slice(0, 4).map((tech) => (
             <span
               key={tech}

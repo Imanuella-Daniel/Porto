@@ -43,7 +43,6 @@ export interface Certification {
   description: string;
   fileUrl: string;
   fileType: "pdf" | "image";
-  hours?: string;
   score?: string;
 }
 
@@ -58,8 +57,8 @@ export const workExperience: TimelineItem[] = [
       "Mendukung operasional layanan perpustakaan dan membantu administrasi koleksi perpustakaan secara terstruktur.",
     details: [
       "Mengorganisasi 300+ koleksi perpustakaan berdasarkan standar Dewey Decimal Classification (DDC) serta memperbarui data ketersediaan buku, majalah, dan jurnal.",
-      "Membantu sekitar 10–20 pengunjung setiap hari kerja menemukan referensi melalui katalog digital perpustakaan (OPAC).",
-      "Mendata 28 transaksi peminjaman fasilitas perpustakaan untuk mendukung pencatatan administrasi penggunaan fasilitas.",
+      "Membantu 10-20 pengunjung setiap hari kerja menemukan referensi melalui katalog digital perpustakaan (OPAC).",
+      "Mendata 28+ transaksi peminjaman fasilitas perpustakaan setiap hari kerja untuk mendukung pencatatan administrasi penggunaannya.",
     ],
   },
   {
@@ -71,10 +70,11 @@ export const workExperience: TimelineItem[] = [
     description:
       "Magang sebagai IT Business Partner, terlibat dalam perancangan dan pengembangan modul sistem operasional perkebunan yang terintegrasi dengan SAP.",
     details: [
-      "Berkolaborasi dengan tim untuk menganalisis kebutuhan pengguna di lingkungan perkebunan dan menyusun spesifikasi fungsional sebagai acuan pengembangan sistem.",
-      "Mengembangkan sistem terintegrasi SAP bersama tim developer untuk mendukung pengelolaan data tenaga kerja bagi 150+ mandor, mencakup validasi status keaktifan dan pelaporan ketidaksesuaian data dengan kondisi aktual di lapangan.",
-      "Menjalankan 15 skenario pengujian API menggunakan Postman untuk memvalidasi respons endpoint dan kesesuaian data yang dikembalikan.",
-      "Merancang dan mengembangkan sistem manajemen rapat secara mandiri untuk 5 departemen, dengan mengotomatisasi 3 proses: pengingat jadwal rapat, distribusi hasil rapat, dan pemantauan tenggat tugas PIC.",
+      "Menganalisis kebutuhan pengguna di lingkungan perkebunan bersama tim dan menyusun 10+ dokumen spesifikasi fungsional sebagai acuan pengembangan sistem.",
+      "Mengembangkan dan menguji sistem manajemen data tenaga kerja bagi 150+ mandor dengan fitur validasi status pekerja secara real-time guna mencegah kesalahan input data di lapangan.",
+      "Merancang sistem manajemen rapat untuk 5 departemen guna mengotomatisasi pengingat jadwal, alur pengiriman notulen, dan pelacakan tenggat tugas PIC.",
+      "Melakukan pengujian API menggunakan Postman dan pengujian manual pada 5+ skenario untuk memastikan fungsionalitas sistem sesuai kebutuhan pengguna.",
+      "Menyusun 5+ panduan pengguna (user guide) dan video tutorial untuk membantu pengguna memahami fitur dan mengoperasikan sistem secara mandiri.",
     ],
     tech: ["SAP", "Laravel", "MySQL", "Bootstrap", "Postman"],
   },
@@ -88,8 +88,7 @@ export const workExperience: TimelineItem[] = [
       "Membimbing 195 mahasiswa dalam memahami konsep Object-Oriented Programming (OOP) dan penanganan kesalahan (Exception Handling) menggunakan Java.",
     details: [
       "Membimbing 195 mahasiswa dalam memahami dan menerapkan konsep Pemrograman Berorientasi Objek melalui 60 pertemuan praktikum.",
-      "Menyusun materi Exception Handling dan latihan pemrograman Java untuk mendukung pembelajaran praktikum, dengan rata-rata nilai akhir mahasiswa sebesar 92/100.",
-      "Menyusun soal latihan terstruktur, studi kasus pemrograman, dan melakukan penilaian kode mahasiswa.",
+      "Menyusun modul praktikum materi Exception Handling dan skenario latihan pemrograman Java, menghasilkan rata-rata nilai akhir mahasiswa sebesar 92/100.",
     ],
     tech: ["Java", "OOP", "Exception Handling"],
   },
@@ -105,9 +104,8 @@ export const organizationExperience: TimelineItem[] = [
     description:
       "Bertanggung jawab dalam pengelolaan administrasi dan data kepesertaan acara.",
     details: [
-      "Mengelola data registrasi dan rekapitulasi peserta lomba menggunakan Microsoft Excel.",
-      "Berkoordinasi aktif dengan divisi acara untuk kelancaran jadwal dan komunikasi.",
-      "Merancang sertifikat digital peserta menggunakan Canva.",
+      "Mengelola pendaftaran dan merekapitulasi data 100+ peserta lomba menggunakan Google Forms dan Microsoft Excel untuk mendukung administrasi peserta.",
+      "Membuat 100+ sertifikat peserta menggunakan Canva serta membantu penjualan dan pemeriksaan tiket selama pelaksanaan acara.",
     ],
     tech: ["Microsoft Excel", "Canva"],
   },
@@ -120,8 +118,8 @@ export const organizationExperience: TimelineItem[] = [
     description:
       "Bertanggung jawab menjaga ketertiban dan kelancaran selama seluruh rangkaian kegiatan acara dan pertunjukan.",
     details: [
-      "Menjaga ketertiban area panggung, peserta, dan penonton selama lomba dan konser.",
-      "Menyusun dan menegakkan peraturan ketertiban demi keamanan bersama.",
+      "Berkoordinasi dengan 10 anggota tim keamanan untuk menjaga ketertiban acara.",
+      "Membantu menyusun dan menerapkan tata tertib serta memantau 3 area kegiatan utama untuk mendukung keamanan 200+ peserta dan panitia.",
     ],
   },
 ];
@@ -139,7 +137,6 @@ export const certifications: Certification[] = [
     validUntil: "21 Januari 2028",
     credentialId: "MEPJQEYYWX3V",
     credentialUrl: "https://www.dicoding.com/certificates/MEPJQEYYWX3V",
-    hours: "45 Jam",
     skills: "Node.js, RESTful API, Hapi Framework, Postman, AWS EC2, Bookshelf API",
     skillsList: ["Node.js", "RESTful API", "Hapi Framework", "Postman", "AWS EC2"],
     description:
@@ -159,7 +156,6 @@ export const certifications: Certification[] = [
     validUntil: "31 Januari 2028",
     credentialId: "81P2L8K9YZOY",
     credentialUrl: "https://www.dicoding.com/certificates/81P2L8K9YZOY",
-    hours: "15 Jam",
     skills: "DevOps Culture, CI/CD Pipeline, CALMS Framework, The Three Ways, AWS Ecosystem",
     skillsList: ["DevOps Culture", "CI/CD Pipeline", "CALMS Framework", "The Three Ways"],
     description:
@@ -178,7 +174,6 @@ export const certifications: Certification[] = [
     validUntil: "01 Februari 2028",
     credentialId: "NVP75OY6WXR0",
     credentialUrl: "https://www.dicoding.com/certificates/NVP75OY6WXR0",
-    hours: "15 Jam",
     skills: "SOLID Principles, OOP Architecture, Clean Code, Software Design Principles",
     skillsList: ["SOLID Principles", "OOP Architecture", "Clean Code", "Design Patterns"],
     description:
@@ -197,7 +192,6 @@ export const certifications: Certification[] = [
     validUntil: "04 Februari 2028",
     credentialId: "1OP820NQ8PQK",
     credentialUrl: "https://www.dicoding.com/certificates/1OP820NQ8PQK",
-    hours: "11 Jam",
     skills: "SQL, Relational Database, DBMS, DDL & DML, Data Querying",
     skillsList: ["SQL", "Relational Database", "DDL & DML", "Query Optimization"],
     description:
@@ -217,7 +211,6 @@ export const certifications: Certification[] = [
     validUntil: "18 Februari 2028",
     credentialId: "JMZVE493QPN9",
     credentialUrl: "https://www.dicoding.com/certificates/JMZVE493QPN9",
-    hours: "11 Jam",
     skills: "Data Science, Data Analysis Lifecycle, Machine Learning Concepts, Data Decision Making",
     skillsList: ["Data Science", "Machine Learning", "Data Lifecycle", "Python & SQL"],
     description:
@@ -237,7 +230,6 @@ export const certifications: Certification[] = [
     validUntil: "18 Februari 2028",
     credentialId: "81P2L472NZOY",
     credentialUrl: "https://www.dicoding.com/certificates/81P2L472NZOY",
-    hours: "16 Jam",
     skills: "Visualisasi Data, Google Sheets, Prinsip Gestalt, Preattentive Attributes, Data Storytelling",
     skillsList: ["Google Sheets", "Visualisasi Data", "Gestalt Principles", "Data Storytelling"],
     description:
@@ -256,7 +248,6 @@ export const certifications: Certification[] = [
     validUntil: "18 Februari 2028",
     credentialId: "KEXL7Y8YYXG2",
     credentialUrl: "https://www.dicoding.com/certificates/KEXL7Y8YYXG2",
-    hours: "15 Jam",
     skills: "Java, Object-Oriented Programming (OOP), Collections, Exception Handling",
     skillsList: ["Java", "OOP", "Collections Framework", "Exception Handling"],
     description:
@@ -276,7 +267,6 @@ export const certifications: Certification[] = [
     validUntil: "01 Februari 2028",
     credentialId: "L4PQEGMMOPO1",
     credentialUrl: "https://www.dicoding.com/certificates/L4PQEGMMOPO1",
-    hours: "20 Jam",
     skills: "Dart, Dart Type System, OOP, Asynchronous Futures, Effective Dart",
     skillsList: ["Dart", "OOP", "Async Futures", "Effective Dart"],
     description:
@@ -296,7 +286,6 @@ export const certifications: Certification[] = [
     validUntil: "29 September 2027",
     credentialId: "KEXLY3R1MZG2",
     credentialUrl: "https://www.dicoding.com/certificates/KEXLY3R1MZG2",
-    hours: "46 Jam",
     skills: "JavaScript ES6+, OOP, Functional Programming, Asynchronous (Promise, async/await), Code Quality",
     skillsList: ["JavaScript ES6+", "Async / Await", "OOP", "Functional Programming"],
     description:
