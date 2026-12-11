@@ -25,7 +25,7 @@ Lulusan S1 Informatika Universitas Atma Jaya Yogyakarta dengan pengalaman di bid
 |Menjalankan 15 skenario pengujian API menggunakan Postman untuk memvalidasi respons endpoint dan kesesuaian data<br>Merancang dan mengembangkan sistem manajemen rapat secara mandiri untuk 5 departemen, dengan mengotomatisasi 3 p<br>rapat, distribusi hasil rapat, dan pemantauan tenggat tugas PIC.|yang dikembalikan.<br>roses: pengingat jadwal|
 |**Universitas Atma Jaya Yogyakarta-  Yogyakarta, Indonesia**|Feb 2025 - Jul 2025|
 |_Asisten Dosen – Pemrograman Berorientasi Objek_||
-|Membimbing 195 mahasiswa dalam memahami dan menerapkan konsep Pemrograman Berorientasi Objek melalui 60 pert<br>Menyusun materi Exception Handling dan latihan pemrograman Java untuk mendukung pembelajaran praktikum, dengan r<br>mahasiswa sebesar 92/100.|emuan praktikum.<br>ata-rata nilai akhir|
+|Membimbing 195 mahasiswa dalam memahami dan menerapkan konsep Pemrograman Berorientasi Objek melalui 60 pert<br>Menyusun materi Exception Handling dan latihan pemrograman Java untuk mendukung pembelajaran praktikum|
 
 
 

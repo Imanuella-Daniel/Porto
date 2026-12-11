@@ -101,9 +101,11 @@ export default function Home() {
                   <strong className="font-semibold text-white">
                     S1 Informatika Universitas Atma Jaya Yogyakarta
                   </strong>{" "}
-                  dengan fokus pada pengembangan perangkat lunak full-stack, basis data relasional, dan analisis sistem. Saat bertugas sebagai{" "}
+                  dengan fokus pada pengembangan perangkat lunak full-stack,
+                  basis data relasional, dan analisis sistem. Saat bertugas
+                  sebagai{" "}
                   <strong className="font-semibold text-white">
-                    IT System Support Plantation
+                    IT System Support
                   </strong>{" "}
                   di{" "}
                   <strong className="font-semibold text-white">
@@ -116,8 +118,8 @@ export default function Home() {
                     5 departemen
                   </strong>{" "}
                   serta mengimplementasikan modul operasional terintegrasi{" "}
-                  <strong className="font-semibold text-white">SAP</strong>{" "}
-                  yang digunakan oleh lebih dari{" "}
+                  <strong className="font-semibold text-white">SAP</strong> yang
+                  digunakan oleh lebih dari{" "}
                   <strong className="font-semibold text-white">
                     150 mandor lapangan
                   </strong>
