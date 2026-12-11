@@ -88,7 +88,7 @@ export const workExperience: TimelineItem[] = [
       "Membimbing 195 mahasiswa dalam memahami konsep Object-Oriented Programming (OOP) dan penanganan kesalahan (Exception Handling) menggunakan Java.",
     details: [
       "Membimbing 195 mahasiswa dalam memahami dan menerapkan konsep Pemrograman Berorientasi Objek melalui 60 pertemuan praktikum.",
-      "Menyusun modul praktikum materi Exception Handling dan skenario latihan pemrograman Java, menghasilkan rata-rata nilai akhir mahasiswa sebesar 92/100.",
+      "Menyusun modul praktikum materi Exception Handling dan skenario latihan pemrograman Java.",
     ],
     tech: ["Java", "OOP", "Exception Handling"],
   },
@@ -137,8 +137,15 @@ export const certifications: Certification[] = [
     validUntil: "21 Januari 2028",
     credentialId: "MEPJQEYYWX3V",
     credentialUrl: "https://www.dicoding.com/certificates/MEPJQEYYWX3V",
-    skills: "Node.js, RESTful API, Hapi Framework, Postman, AWS EC2, Bookshelf API",
-    skillsList: ["Node.js", "RESTful API", "Hapi Framework", "Postman", "AWS EC2"],
+    skills:
+      "Node.js, RESTful API, Hapi Framework, Postman, AWS EC2, Bookshelf API",
+    skillsList: [
+      "Node.js",
+      "RESTful API",
+      "Hapi Framework",
+      "Postman",
+      "AWS EC2",
+    ],
     description:
       "Standar kompetensi internasional AWS untuk membangun web service RESTful API menggunakan Node.js dan Hapi framework, otomatisasi pengujian endpoint via Postman, serta deployment ke Amazon EC2.",
     fileUrl: "/Sertifikat/Belajar Back-End Pemula dengan JavaScript.pdf",
@@ -156,8 +163,14 @@ export const certifications: Certification[] = [
     validUntil: "31 Januari 2028",
     credentialId: "81P2L8K9YZOY",
     credentialUrl: "https://www.dicoding.com/certificates/81P2L8K9YZOY",
-    skills: "DevOps Culture, CI/CD Pipeline, CALMS Framework, The Three Ways, AWS Ecosystem",
-    skillsList: ["DevOps Culture", "CI/CD Pipeline", "CALMS Framework", "The Three Ways"],
+    skills:
+      "DevOps Culture, CI/CD Pipeline, CALMS Framework, The Three Ways, AWS Ecosystem",
+    skillsList: [
+      "DevOps Culture",
+      "CI/CD Pipeline",
+      "CALMS Framework",
+      "The Three Ways",
+    ],
     description:
       "Memahami kultur kolaborasi DevOps, prinsip The Three Ways, framework CALMS, implementasi otomatisasi pipeline CI/CD, dan studi kasus arsitektur cloud Amazon.",
     fileUrl: "/Sertifikat/Belajar Dasar-Dasar DevOps.pdf",
@@ -174,8 +187,14 @@ export const certifications: Certification[] = [
     validUntil: "01 Februari 2028",
     credentialId: "NVP75OY6WXR0",
     credentialUrl: "https://www.dicoding.com/certificates/NVP75OY6WXR0",
-    skills: "SOLID Principles, OOP Architecture, Clean Code, Software Design Principles",
-    skillsList: ["SOLID Principles", "OOP Architecture", "Clean Code", "Design Patterns"],
+    skills:
+      "SOLID Principles, OOP Architecture, Clean Code, Software Design Principles",
+    skillsList: [
+      "SOLID Principles",
+      "OOP Architecture",
+      "Clean Code",
+      "Design Patterns",
+    ],
     description:
       "Mendalami 5 prinsip arsitektur perangkat lunak SOLID (Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation, Dependency Inversion) untuk menghasilkan kode yang fleksibel, modular, dan maintainable.",
     fileUrl: "/Sertifikat/Belajar Prinsip Pemrograman SOLID.pdf",
@@ -193,7 +212,12 @@ export const certifications: Certification[] = [
     credentialId: "1OP820NQ8PQK",
     credentialUrl: "https://www.dicoding.com/certificates/1OP820NQ8PQK",
     skills: "SQL, Relational Database, DBMS, DDL & DML, Data Querying",
-    skillsList: ["SQL", "Relational Database", "DDL & DML", "Query Optimization"],
+    skillsList: [
+      "SQL",
+      "Relational Database",
+      "DDL & DML",
+      "Query Optimization",
+    ],
     description:
       "Menguasai bahasa SQL dan manajemen basis data relasional (RDBMS), perancangan skema data (DDL), manipulasi data (DML), agregasi, relasi, dan penulisan kueri terstruktur.",
     fileUrl: "/Sertifikat/Belajar Dasar Structured Query Language (SQL).pdf",
@@ -211,8 +235,14 @@ export const certifications: Certification[] = [
     validUntil: "18 Februari 2028",
     credentialId: "JMZVE493QPN9",
     credentialUrl: "https://www.dicoding.com/certificates/JMZVE493QPN9",
-    skills: "Data Science, Data Analysis Lifecycle, Machine Learning Concepts, Data Decision Making",
-    skillsList: ["Data Science", "Machine Learning", "Data Lifecycle", "Python & SQL"],
+    skills:
+      "Data Science, Data Analysis Lifecycle, Machine Learning Concepts, Data Decision Making",
+    skillsList: [
+      "Data Science",
+      "Machine Learning",
+      "Data Lifecycle",
+      "Python & SQL",
+    ],
     description:
       "Mengenal fondasi data science bersama Google Developers Partner, siklus analisis data, pengenalan algoritma machine learning di industri, dan metode pemanfaatan data untuk strategi bisnis.",
     fileUrl: "/Sertifikat/Belajar Dasar Data Science.pdf",
@@ -230,8 +260,14 @@ export const certifications: Certification[] = [
     validUntil: "18 Februari 2028",
     credentialId: "81P2L472NZOY",
     credentialUrl: "https://www.dicoding.com/certificates/81P2L472NZOY",
-    skills: "Visualisasi Data, Google Sheets, Prinsip Gestalt, Preattentive Attributes, Data Storytelling",
-    skillsList: ["Google Sheets", "Visualisasi Data", "Gestalt Principles", "Data Storytelling"],
+    skills:
+      "Visualisasi Data, Google Sheets, Prinsip Gestalt, Preattentive Attributes, Data Storytelling",
+    skillsList: [
+      "Google Sheets",
+      "Visualisasi Data",
+      "Gestalt Principles",
+      "Data Storytelling",
+    ],
     description:
       "Mempelajari transformasi dataset mentah menjadi visualisasi grafik yang komunikatif menggunakan Google Sheets, prinsip Gestalt, atribut pra-perhatian, dan teknik data storytelling.",
     fileUrl: "/Sertifikat/Belajar Dasar Visualisasi Data.pdf",
@@ -248,7 +284,8 @@ export const certifications: Certification[] = [
     validUntil: "18 Februari 2028",
     credentialId: "KEXL7Y8YYXG2",
     credentialUrl: "https://www.dicoding.com/certificates/KEXL7Y8YYXG2",
-    skills: "Java, Object-Oriented Programming (OOP), Collections, Exception Handling",
+    skills:
+      "Java, Object-Oriented Programming (OOP), Collections, Exception Handling",
     skillsList: ["Java", "OOP", "Collections Framework", "Exception Handling"],
     description:
       "Mempelajari sintaks dasar Java, struktur data koleksi (List, Set, Map), pilar Object-Oriented Programming (Inheritance, Polymorphism, Abstraction, Encapsulation), dan penanganan error.",
@@ -286,8 +323,14 @@ export const certifications: Certification[] = [
     validUntil: "29 September 2027",
     credentialId: "KEXLY3R1MZG2",
     credentialUrl: "https://www.dicoding.com/certificates/KEXLY3R1MZG2",
-    skills: "JavaScript ES6+, OOP, Functional Programming, Asynchronous (Promise, async/await), Code Quality",
-    skillsList: ["JavaScript ES6+", "Async / Await", "OOP", "Functional Programming"],
+    skills:
+      "JavaScript ES6+, OOP, Functional Programming, Asynchronous (Promise, async/await), Code Quality",
+    skillsList: [
+      "JavaScript ES6+",
+      "Async / Await",
+      "OOP",
+      "Functional Programming",
+    ],
     description:
       "Memahami esensi JavaScript modern (ES6+), struktur data lanjutan, OOP, functional programming, asynchronous runtime, hingga pengujian dan penulisan kode berkualitas.",
     fileUrl: "/Sertifikat/Belajar Dasar Pemrograman JavaScript.pdf",
@@ -305,8 +348,15 @@ export const certifications: Certification[] = [
     credentialId: "76712df1",
     credentialUrl: "https://englishscore.com/verify",
     score: "Skor 342 · CEFR B1 Intermediate",
-    skills: "English Professional, Grammar (392), Vocabulary (377), Reading (291), Listening (307)",
-    skillsList: ["English Professional", "CEFR B1", "Grammar 392", "Vocab 377", "Listening 307"],
+    skills:
+      "English Professional, Grammar (392), Vocabulary (377), Reading (291), Listening (307)",
+    skillsList: [
+      "English Professional",
+      "CEFR B1",
+      "Grammar 392",
+      "Vocab 377",
+      "Listening 307",
+    ],
     description:
       "Sertifikasi uji kompetensi bahasa Inggris berstandar internasional dari British Council dengan pencapaian CEFR Level B1 (Intermediate) untuk komunikasi kerja dan profesional.",
     fileUrl: "/Sertifikat/English Score_220711901_Imanuella Daniel.pdf",
@@ -322,7 +372,8 @@ export const certifications: Certification[] = [
     date: "26 Februari 2023",
     year: "2023",
     credentialId: "0354950 /BHM-PUSKANAS/OSSI-S/II/2023",
-    skills: "Matematika, Pemecahan Masalah Kuantitatif, Analisis Logika Komputasi",
+    skills:
+      "Matematika, Pemecahan Masalah Kuantitatif, Analisis Logika Komputasi",
     skillsList: ["Matematika", "Problem Solving", "Logika Kuantitatif"],
     description:
       "Piagam penghargaan sebagai Peserta Aktif dalam ajang kompetisi sains tingkat nasional perguruan tinggi se-Indonesia (OSSI) pada bidang Matematika.",
@@ -338,8 +389,14 @@ export const certifications: Certification[] = [
     categoryKey: "achievement",
     date: "Tahun Ajaran 2022/2023",
     year: "2023",
-    skills: "Design Thinking, Ideasi Solusi Digital, Kreativitas, UI/UX Prototyping",
-    skillsList: ["Design Thinking", "Inovasi Kreatif", "Prototyping", "Kreativitas"],
+    skills:
+      "Design Thinking, Ideasi Solusi Digital, Kreativitas, UI/UX Prototyping",
+    skillsList: [
+      "Design Thinking",
+      "Inovasi Kreatif",
+      "Prototyping",
+      "Kreativitas",
+    ],
     description:
       "Sertifikat partisipasi sebagai Peserta dalam Pameran Karya Inovasi Mahasiswa Mata Kuliah Pemikiran Desain dan Kreatifitas Program Studi Informatika UAJY Tahun 2022/2023.",
     fileUrl: "/Sertifikat/8 Imanuella Daniel.png",
